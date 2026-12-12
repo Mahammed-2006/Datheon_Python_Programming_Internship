@@ -1,0 +1,55 @@
+{
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST."
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace."
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review."
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Use the 'Forgot Password' link on the Datheon Student Portal login page, or contact the IT helpdesk with your student ID."
+    },
+    {
+      "question": "What documents are required for onboarding?",
+      "answer": "Typically a government-issued ID, proof of address, academic transcripts, and the signed offer letter. Check your onboarding checklist for the complete list."
+    },
+    {
+      "question": "How do I access the learning portal?",
+      "answer": "Use your student credentials to log in at learning.datheon.com. If you encounter issues, contact the LMS support team."
+    },
+    {
+      "question": "Can I change my project team after submission?",
+      "answer": "Team changes may be possible during the first two weeks of the program. Submit a request via the Student Workspace with a valid reason and your mentor's approval."
+    },
+    {
+      "question": "What is the refund policy for the program?",
+      "answer": "Refunds are processed according to the terms in your enrollment agreement. Requests must be submitted in writing to the admissions office within 14 days of the program start date."
+    },
+    {
+      "question": "How do I contact my mentor?",
+      "answer": "Mentor contact details are available in your Student Workspace under the 'Mentorship' section. You can also use the internal messaging system for non-urgent queries."
+    },
+    {
+      "question": "Are there any coding environment requirements?",
+      "answer": "A modern web browser is sufficient for most tasks. For local development, we recommend VS Code with Python 3.9+. Remote development environments are provided on request."
+    },
+    {
+      "question": "What health and safety measures are in place?",
+      "answer": "All on-site activities follow local health guidelines. Remote work options are available. Emergency contacts and safety procedures are posted in the Student Workspace."
+    }
+  ]
+}
